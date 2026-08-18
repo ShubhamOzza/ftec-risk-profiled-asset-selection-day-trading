@@ -1,0 +1,15 @@
+,Value
+project_name,Risk_Profiled_Asset_Selection_and_Day_Trading_Momentum_Strategy
+data_start,2025-06-02
+data_end,2026-01-02
+benchmark_failed,False
+initial_investment,1000.0
+ending_portfolio_value,843.1870162623605
+total_return_pct,-0.1568129837376394
+num_trading_days,64
+mean_daily_return,-0.0023756244863238365
+daily_return_std,0.023850236741908698
+annual_risk_free_rate_assumption,0.04
+daily_risk_free_rate,0.00015873015873015873
+annualized_sharpe_ratio,-1.6868441678162467
+period_sharpe_ratio,-0.8500895559164748

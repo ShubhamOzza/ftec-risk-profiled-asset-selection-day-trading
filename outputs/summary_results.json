@@ -1,0 +1,122 @@
+{
+  "project_name": "Risk_Profiled_Asset_Selection_and_Day_Trading_Momentum_Strategy",
+  "data_start": "2025-06-02",
+  "data_end": "2026-01-02",
+  "six_month_window": [
+    "2025-07-01",
+    "2025-12-31"
+  ],
+  "backtest_window": [
+    "2025-10-01",
+    "2025-12-31"
+  ],
+  "failed_tickers": [],
+  "benchmark_failed": false,
+  "active_tickers": [
+    "QQQ",
+    "TQQQ",
+    "YINN",
+    "GOOGL",
+    "NVDA",
+    "SLV",
+    "GS",
+    "IREN"
+  ],
+  "investor_recommendations": {
+    "Investor_1_SteadyGrowth_LowRisk": "SLV",
+    "Investor_2_ExtremeRisk": "IREN",
+    "Investor_3_Balanced": "GOOGL"
+  },
+  "risk_classification": [
+    {
+      "Ticker": "QQQ",
+      "AnnualizedVolatility": 0.1477458195377584,
+      "Beta_vs_SPY": 1.2906124243274162,
+      "MaxDrawdown": -0.07880213769443278,
+      "SixMonthReturn": 0.12307356354980725,
+      "TradingDaysObserved": 128,
+      "RiskScore": -0.803873435169677,
+      "RiskTier": "Low"
+    },
+    {
+      "Ticker": "GS",
+      "AnnualizedVolatility": 0.22942113728800512,
+      "Beta_vs_SPY": 1.3754704177930295,
+      "MaxDrawdown": -0.07779772909081861,
+      "SixMonthReturn": 0.24423176494199694,
+      "TradingDaysObserved": 128,
+      "RiskScore": -0.6778975483183013,
+      "RiskTier": "Low"
+    },
+    {
+      "Ticker": "SLV",
+      "AnnualizedVolatility": 0.37413277219436314,
+      "Beta_vs_SPY": 0.5765721473152136,
+      "MaxDrawdown": -0.13768551749392177,
+      "SixMonthReturn": 0.9682248417331849,
+      "TradingDaysObserved": 128,
+      "RiskScore": -0.6242393730285868,
+      "RiskTier": "Low"
+    },
+    {
+      "Ticker": "GOOGL",
+      "AnnualizedVolatility": 0.2811295485793237,
+      "Beta_vs_SPY": 1.4087122171915176,
+      "MaxDrawdown": -0.08261192499076764,
+      "SixMonthReturn": 0.7800273346147337,
+      "TradingDaysObserved": 128,
+      "RiskScore": -0.5932667254597933,
+      "RiskTier": "Medium"
+    },
+    {
+      "Ticker": "NVDA",
+      "AnnualizedVolatility": 0.32404536017730806,
+      "Beta_vs_SPY": 1.792328573397866,
+      "MaxDrawdown": -0.17436240347455878,
+      "SixMonthReturn": 0.21656879509019356,
+      "TradingDaysObserved": 128,
+      "RiskScore": -0.2297278819645873,
+      "RiskTier": "Medium"
+    },
+    {
+      "Ticker": "YINN",
+      "AnnualizedVolatility": 0.5506404313859481,
+      "Beta_vs_SPY": 2.5755744296074674,
+      "MaxDrawdown": -0.2656304730581782,
+      "SixMonthReturn": 0.032234655481325314,
+      "TradingDaysObserved": 128,
+      "RiskScore": 0.4861895455537429,
+      "RiskTier": "High"
+    },
+    {
+      "Ticker": "TQQQ",
+      "AnnualizedVolatility": 0.4426950452840764,
+      "Beta_vs_SPY": 3.8659966822256746,
+      "MaxDrawdown": -0.22974876829653557,
+      "SixMonthReturn": 0.3034986183335229,
+      "TradingDaysObserved": 128,
+      "RiskScore": 0.6818848169746445,
+      "RiskTier": "High"
+    },
+    {
+      "Ticker": "IREN",
+      "AnnualizedVolatility": 1.007539086513542,
+      "Beta_vs_SPY": 2.8998506227839846,
+      "MaxDrawdown": -0.5579113053223435,
+      "SixMonthReturn": 1.4799738406438347,
+      "TradingDaysObserved": 128,
+      "RiskScore": 1.7609306014125579,
+      "RiskTier": "High"
+    }
+  ],
+  "initial_investment": 1000.0,
+  "ending_portfolio_value": 843.1870162623605,
+  "total_return_pct": -0.1568129837376394,
+  "num_trading_days": 64,
+  "mean_daily_return": -0.0023756244863238365,
+  "daily_return_std": 0.023850236741908698,
+  "annual_risk_free_rate_assumption": 0.04,
+  "daily_risk_free_rate": 0.00015873015873015873,
+  "annualized_sharpe_ratio": -1.6868441678162467,
+  "period_sharpe_ratio": -0.8500895559164748
+}
